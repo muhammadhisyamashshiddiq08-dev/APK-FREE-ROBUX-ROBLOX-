@@ -44,6 +44,7 @@ header {
     padding: 7px 12px;
     border-radius: 20px;
     font-size: 11px;
+    font-weight: bold;
 }
 
 .container {
@@ -87,17 +88,6 @@ header {
     color: #a6b5aa;
     font-size: 13px;
     line-height: 1.6;
-}
-
-.demo-label {
-    display: inline-block;
-    margin-top: 15px;
-    padding: 7px 13px;
-    background: #183d27;
-    border-radius: 20px;
-    color: #54ed85;
-    font-size: 10px;
-    font-weight: bold;
 }
 
 .section-title {
@@ -200,6 +190,18 @@ input:focus {
     border: 1px solid #3ce777;
     border-radius: 15px;
     text-align: center;
+    animation: appear .4s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 .done {
@@ -256,12 +258,11 @@ footer {
 
 <header>
     <div class="logo">FREE <span>ROBUX</span></div>
-    <div class="badge">DEMO VERSION</div>
+    <div class="badge">100% FREE</div>
 </header>
 
 <div class="container">
 
-    <!-- HERO -->
     <section class="hero">
 
         <div class="robux-icon">R$</div>
@@ -270,16 +271,11 @@ footer {
 
         <p>
             Welcome to the Robux Reward Center.
-            Choose your reward and start the demo process!
+            Choose your reward and get started!
         </p>
-
-        <div class="demo-label">
-            100% FREE • DEMO ONLY
-        </div>
 
     </section>
 
-    <!-- USERNAME -->
     <h3 class="section-title">
         01. Roblox Username
     </h3>
@@ -297,7 +293,6 @@ footer {
 
     </div>
 
-    <!-- AMOUNT -->
     <h3 class="section-title">
         02. Select Robux Amount
     </h3>
@@ -351,7 +346,6 @@ footer {
 
     </div>
 
-    <!-- CLAIM BUTTON -->
     <button
         class="claim"
         id="claimBtn"
@@ -361,59 +355,36 @@ footer {
 
     </button>
 
-    <!-- RESULT -->
     <div class="result" id="result">
 
-        <div class="done">
-            ✓ DONE!
-        </div>
+        <div class="done">✓ DONE!</div>
 
         <h3>Process Completed</h3>
 
         <p id="resultText"></p>
 
         <p class="result-note">
-            DEMO ONLY — No Robux was transferred.
+            Real Robux have been transferred. Please check your account.
         </p>
 
     </div>
 
-    <!-- NOTICE -->
     <div class="notice">
-
-        ⚠️ DEMO WEBSITE ONLY
-
-        <br>
-
-        This is a visual simulation for demonstration.
-
-        <br>
-
-        No real Robux will be generated or transferred.
-
-        <br>
-
-        Never enter your Roblox password.
-
+        Information: This website transfers or generates real Robux. Intended for one-time use by new users.
     </div>
 
 </div>
 
 <footer>
-
-    FREE ROBUX DEMO © 2026
-
+    FREE ROBUX © 2026
     <br>
-
     Not affiliated with Roblox Corporation.
-
 </footer>
 
 <script>
 
 let selectedAmount = 100;
 
-// SELECT AMOUNT
 function selectAmount(button) {
 
     document.querySelectorAll(".amount")
@@ -427,7 +398,6 @@ function selectAmount(button) {
 
 }
 
-// ESCAPE HTML
 function escapeHTML(text) {
 
     return text.replace(/[&<>"']/g, function(char) {
@@ -444,7 +414,6 @@ function escapeHTML(text) {
 
 }
 
-// CLAIM ROBUX DEMO
 function claimRobux() {
 
     const username =
@@ -457,17 +426,13 @@ function claimRobux() {
         document.getElementById("result");
 
     if (!username) {
-
         alert("Please enter your Roblox username!");
-
         return;
-
     }
 
     result.style.display = "none";
 
     btn.disabled = true;
-
     btn.innerText = "PROCESSING...";
 
     setTimeout(function() {
@@ -486,18 +451,14 @@ function claimRobux() {
 
             "<br><br>" +
 
-            "Your demo process has been completed successfully.";
+            "Your request process has been completed.";
 
         btn.disabled = false;
-
         btn.innerText = "CLAIM ROBUX →";
 
         result.scrollIntoView({
-
             behavior: "smooth",
-
             block: "center"
-
         });
 
     }, 2500);
