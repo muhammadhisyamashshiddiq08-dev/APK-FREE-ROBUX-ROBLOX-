@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d0b">
+
+<title>FREE ROBUX | Roblox</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #090d0b;
+    color: white;
+    min-height: 100vh;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #202a23;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.logo span {
+    color: #42e879;
+}
+
+.badge {
+    background: #183d27;
+    color: #54ed85;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.container {
+    max-width: 470px;
+    margin: auto;
+    padding: 22px 18px;
+}
+
+.hero {
+    text-align: center;
+    padding: 30px 15px;
+    background: linear-gradient(145deg,#14291c,#0c1510);
+    border: 1px solid #284c34;
+    border-radius: 18px;
+}
+
+.robux-icon {
+    width: 85px;
+    height: 85px;
+    margin: auto auto 17px;
+    background: #35d76b;
+    color: #07160c;
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 43px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #45e97b;
+}
+
+.hero p {
+    color: #a6b5aa;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.demo-label {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 13px;
+    background: #183d27;
+    border-radius: 20px;
+    color: #54ed85;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.section-title {
+    margin: 27px 0 14px;
+    font-size: 16px;
+}
+
+.input-box {
+    margin-bottom: 18px;
+}
+
+.input-box label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 13px;
+    color: #b8c4bc;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    background: #131a15;
+    border: 1px solid #293b2e;
+    color: white;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #42e879;
+}
+
+.amounts {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+}
+
+.amount {
+    padding: 18px 10px;
+    background: #131a15;
+    border: 1px solid #293b2e;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    transition: .2s;
+}
+
+.amount strong {
+    display: block;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.amount small {
+    color: #45e97b;
+    font-weight: bold;
+    font-size: 11px;
+}
+
+.amount.active {
+    background: #173e26;
+    border: 2px solid #43e879;
+}
+
+.amount:active {
+    transform: scale(.96);
+}
+
+.claim {
+    width: 100%;
+    margin-top: 25px;
+    padding: 17px;
+    background: #42df75;
+    color: #07160c;
+    border: none;
+    border-radius: 11px;
+    font-weight: 900;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.claim:hover {
+    background: #63f18c;
+}
+
+.claim:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.result {
+    display: none;
+    margin-top: 20px;
+    padding: 25px 15px;
+    background: #14291b;
+    border: 1px solid #3ce777;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.done {
+    font-size: 35px;
+    color: #43ed7b;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.result h3 {
+    margin-bottom: 10px;
+}
+
+.result p {
+    color: #c0d0c4;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.result-note {
+    margin-top: 12px;
+    color: #55ed85 !important;
+    font-weight: bold;
+}
+
+.notice {
+    margin-top: 17px;
+    background: #151d17;
+    border: 1px solid #27372b;
+    padding: 14px;
+    border-radius: 10px;
+    color: #aab8ad;
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    color: #657168;
+    font-size: 11px;
+    padding: 25px 10px;
+}
+
+@media(max-width:350px) {
+    .amounts {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FREE <span>ROBUX</span></div>
+    <div class="badge">DEMO VERSION</div>
+</header>
+
+<div class="container">
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="robux-icon">R$</div>
+
+        <h1>FREE <span>ROBUX</span></h1>
+
+        <p>
+            Welcome to the Robux Reward Center.
+            Choose your reward and start the demo process!
+        </p>
+
+        <div class="demo-label">
+            100% FREE • DEMO ONLY
+        </div>
+
+    </section>
+
+    <!-- USERNAME -->
+    <h3 class="section-title">
+        01. Roblox Username
+    </h3>
+
+    <div class="input-box">
+
+        <label>Enter your Roblox username</label>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Your Roblox username"
+            maxlength="20"
+        >
+
+    </div>
+
+    <!-- AMOUNT -->
+    <h3 class="section-title">
+        02. Select Robux Amount
+    </h3>
+
+    <div class="amounts">
+
+        <button class="amount active"
+        data-value="100"
+        onclick="selectAmount(this)">
+
+            <strong>100 R$</strong>
+            <small>FREE • GRATIS</small>
+
+        </button>
+
+        <button class="amount"
+        data-value="500"
+        onclick="selectAmount(this)">
+
+            <strong>500 R$</strong>
+            <small>FREE • GRATIS</small>
+
+        </button>
+
+        <button class="amount"
+        data-value="1000"
+        onclick="selectAmount(this)">
+
+            <strong>1,000 R$</strong>
+            <small>FREE • GRATIS</small>
+
+        </button>
+
+        <button class="amount"
+        data-value="5000"
+        onclick="selectAmount(this)">
+
+            <strong>5,000 R$</strong>
+            <small>FREE • GRATIS</small>
+
+        </button>
+
+        <button class="amount"
+        data-value="10000"
+        onclick="selectAmount(this)">
+
+            <strong>10,000 R$</strong>
+            <small>FREE • GRATIS</small>
+
+        </button>
+
+    </div>
+
+    <!-- CLAIM BUTTON -->
+    <button
+        class="claim"
+        id="claimBtn"
+        onclick="claimRobux()">
+
+        CLAIM ROBUX →
+
+    </button>
+
+    <!-- RESULT -->
+    <div class="result" id="result">
+
+        <div class="done">
+            ✓ DONE!
+        </div>
+
+        <h3>Process Completed</h3>
+
+        <p id="resultText"></p>
+
+        <p class="result-note">
+            DEMO ONLY — No Robux was transferred.
+        </p>
+
+    </div>
+
+    <!-- NOTICE -->
+    <div class="notice">
+
+        ⚠️ DEMO WEBSITE ONLY
+
+        <br>
+
+        This is a visual simulation for demonstration.
+
+        <br>
+
+        No real Robux will be generated or transferred.
+
+        <br>
+
+        Never enter your Roblox password.
+
+    </div>
+
+</div>
+
+<footer>
+
+    FREE ROBUX DEMO © 2026
+
+    <br>
+
+    Not affiliated with Roblox Corporation.
+
+</footer>
+
+<script>
+
+let selectedAmount = 100;
+
+// SELECT AMOUNT
+function selectAmount(button) {
+
+    document.querySelectorAll(".amount")
+    .forEach(item => {
+        item.classList.remove("active");
+    });
+
+    button.classList.add("active");
+
+    selectedAmount = Number(button.dataset.value);
+
+}
+
+// ESCAPE HTML
+function escapeHTML(text) {
+
+    return text.replace(/[&<>"']/g, function(char) {
+
+        return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#039;"
+        }[char];
+
+    });
+
+}
+
+// CLAIM ROBUX DEMO
+function claimRobux() {
+
+    const username =
+        document.getElementById("username").value.trim();
+
+    const btn =
+        document.getElementById("claimBtn");
+
+    const result =
+        document.getElementById("result");
+
+    if (!username) {
+
+        alert("Please enter your Roblox username!");
+
+        return;
+
+    }
+
+    result.style.display = "none";
+
+    btn.disabled = true;
+
+    btn.innerText = "PROCESSING...";
+
+    setTimeout(function() {
+
+        result.style.display = "block";
+
+        document.getElementById("resultText").innerHTML =
+
+            "Username: <b>" +
+            escapeHTML(username) +
+            "</b><br>" +
+
+            "Selected Reward: <b>" +
+            selectedAmount.toLocaleString() +
+            " Robux</b>" +
+
+            "<br><br>" +
+
+            "Your demo process has been completed successfully.";
+
+        btn.disabled = false;
+
+        btn.innerText = "CLAIM ROBUX →";
+
+        result.scrollIntoView({
+
+            behavior: "smooth",
+
+            block: "center"
+
+        });
+
+    }, 2500);
+
+}
+
+</script>
+
+</body>
+</html>
